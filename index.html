@@ -104,8 +104,8 @@ footer a{color:var(--aqua);margin-right:18px}.brandf{display:flex;align-items:ce
 <section id="home">
  <div class="hero"><div class="wrap">
   <div class="herotext">
-   <h1>Genetically modified crops in the Philippines, on the record</h1>
-   <p>Where they have been documented, what has been approved, and the source behind each entry.</p>
+   <h1>Where GMOs are documented in the Philippines</h1>
+   <p>A map and database of genetically modified crops, products and approvals, with a source behind each record.</p>
    <form class="herosearch" id="heroform" role="search"><input id="hq" type="search" placeholder="Search a province, city or town" aria-label="Search a province, city or town" autocomplete="off"><button class="btn" type="submit">Search map</button></form>
    <p class="small">Or <a href="#database">browse the GMO database</a>.</p>
   </div>
@@ -113,7 +113,7 @@ footer a{color:var(--aqua);margin-right:18px}.brandf{display:flex;align-items:ce
  </div></div>
  <div class="wrap">
   <dl class="figures" id="stats"></dl>
-  <p class="note"><b>How to read these records.</b> An approval does not mean a GMO is grown or sold. A product containing corn or soy is not assumed to be GM. Most documented product tests date from 2000–2007 and say nothing about what is on shelves today.</p>
+  <p class="note"><b>Read this first.</b> An approval does not mean a GMO is grown or sold. A product containing corn or soy is not assumed to be GM. Most documented product tests date from 2000–2007 and say nothing about what is on shelves today.</p>
   <div class="two">
    <div><h2>GM corn area by region</h2><p class="muted">Hectares, August 2021 to February 2022. <span data-src="bpi_adopt"></span></p><div id="bars"></div></div>
    <div><h2>Approval records by crop</h2><p class="muted">Permits for direct use and for planting are counted separately.</p><div id="cropBars"></div><h3>By intended use</h3><div id="useBars"></div></div>
@@ -125,13 +125,13 @@ footer a{color:var(--aqua);margin-right:18px}.brandf{display:flex;align-items:ce
  <div class="atlas">
   <aside>
    <div class="side-top">
-    <h1>Map</h1>
+    <h1>Philippine Map</h1>
     <div class="combo">
      <input id="mq" type="search" placeholder="Province, city, town, crop or organisation" aria-label="Search the map" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list" autocomplete="off">
      <ul id="sugg" role="listbox" hidden></ul>
     </div>
     <details id="filterbox"><summary>Filter records</summary><div class="filters"><select id="mcrop" aria-label="Crop"></select><select id="mregion" aria-label="Region"></select><select id="mprov" aria-label="Province"></select><select id="mstatus" aria-label="Status"></select></div></details>
-    <button id="mreset" class="link" type="button">Clear search and filters</button>
+    <button id="mreset" class="btn ghost" type="button">Clear search and filters</button>
    </div>
    <div id="detail" aria-live="polite"></div>
    <div id="mlist"></div>
@@ -391,7 +391,7 @@ const ABOUT = `<article><h1>About GMOnitor</h1>
 <p>GMOnitor is an academic prototype that brings together maps, approval records, product evidence and plain explanations so consumers, students, farmers and educators can check claims for themselves.</p>
 <h2>How records are verified</h2><ul><li>Government records come first, then courts and research, then news. Advocacy findings are labelled as such.</li><li>Each record links its source and keeps planting approvals separate from food, feed and processing approvals.</li><li>A crop ingredient alone never makes a product "GMO".</li><li>Historical evidence is dated and not presented as current.</li></ul>
 <h2>Known gaps</h2><ul><li>The approval list mainly reflects permits issued from 2016 to 2022 under the 2016 rules, plus a few later ones. It is not the complete current registry, and permit validity or expiry is not tracked.</li><li>Regional corn hectares are for the 2021–22 dry season.</li><li>We found no verified, current, store-level record of GM food products or seed vendors.</li><li>Sources were consulted through search and page retrieval; open each link before citing it in academic work.</li></ul>
-<h2>Corrections</h2><p>Send a correction with a public source to the project team. Contact details: to be added by the team.</p>
+<h2>Corrections</h2><p>Send a correction with a public source to the project team. Contact details:</h2><ul><li>Loren Tañan: loren.tanan@g.msuiit.edu.ph.</li><li>Darlyn Dale Virtudazo: darlyndale.virtudazo@g.msuiit.edu.ph</li><li>Wilson Francisco Jr.: wilsonjr.francisco@g.msuiit.edu.ph</p>
 <h2>All sources</h2><div id="allsrc" class="scroll"></div></article>`;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));

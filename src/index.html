@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GMOnitor</title>
+<meta name="description" content="Source-linked map and database of genetically modified crops, products and approvals in the Philippines.">
+<link rel="icon" type="image/png" href="%FAVICON%">
+<style>/*CSS*/</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <a class="brand" href="#home"><img src="%LOGO%" alt="" width="251" height="440"><span><b>GMOnitor</b><small>GMO records of the Philippines</small></span></a>
+ <nav aria-label="Main"><a href="#home">Home</a><a href="#map">Map</a><a href="#database">GMO Database</a><a href="#learn">Educational Resources</a><a href="#about">About</a></nav>
+</header>
+<main id="main">
+
+<section id="home">
+ <div class="hero"><div class="wrap">
+  <div class="herotext">
+   <h1>Genetically modified crops in the Philippines, on the record</h1>
+   <p>Where they have been documented, what has been approved, and the source behind each entry.</p>
+   <form class="herosearch" id="heroform" role="search"><input id="hq" type="search" placeholder="Search a province, city or town" aria-label="Search a province, city or town" autocomplete="off"><button class="btn" type="submit">Search map</button></form>
+   <p class="small">Or <a href="#database">browse the GMO database</a>.</p>
+  </div>
+  <figure><svg id="heroMap" role="img" aria-label="Map of the Philippines shaded by genetically modified corn area"></svg><figcaption>GM corn area by region, dry season 2021–22. Markers show documented records.</figcaption></figure>
+ </div></div>
+ <div class="wrap">
+  <dl class="figures" id="stats"></dl>
+  <p class="note"><b>How to read these records.</b> An approval does not mean a GMO is grown or sold. A product containing corn or soy is not assumed to be GM. Most documented product tests date from 2000–2007 and say nothing about what is on shelves today.</p>
+  <div class="two">
+   <div><h2>GM corn area by region</h2><p class="muted">Hectares, August 2021 to February 2022. <span data-src="bpi_adopt"></span></p><div id="bars"></div></div>
+   <div><h2>Approval records by crop</h2><p class="muted">Permits for direct use and for planting are counted separately.</p><div id="cropBars"></div><h3>By intended use</h3><div id="useBars"></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="map">
+ <div class="atlas">
+  <aside>
+   <div class="side-top">
+    <h1>Map</h1>
+    <div class="combo">
+     <input id="mq" type="search" placeholder="Province, city, town, crop or organisation" aria-label="Search the map" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list" autocomplete="off">
+     <ul id="sugg" role="listbox" hidden></ul>
+    </div>
+    <details id="filterbox"><summary>Filter records</summary><div class="filters"><select id="mcrop" aria-label="Crop"></select><select id="mregion" aria-label="Region"></select><select id="mprov" aria-label="Province"></select><select id="mstatus" aria-label="Status"></select></div></details>
+    <button id="mreset" class="link" type="button">Clear search and filters</button>
+   </div>
+   <div id="detail" aria-live="polite"></div>
+   <div id="mlist"></div>
+  </aside>
+  <div class="mapbox">
+   <svg id="phmap" role="application" aria-label="Map of the Philippines. Drag to pan, use buttons or scroll to zoom."></svg>
+   <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="zfit" aria-label="Show whole country">⤢</button></div>
+   <div class="key"><div id="legend"></div><div class="scale">GM corn area by region, 2021–22<i></i><span>0 ha</span><span>138,288 ha</span></div></div>
+  </div>
+ </div>
+ <p class="muted wrap">Markers sit at approximate town or province centres, not at farms or stores. Boundaries: <span data-src="geo"></span></p>
+</section>
+
+<section id="database"><div class="wrap">
+ <h1>GMO database</h1>
+ <div class="tabs" role="tablist" id="tabs"></div>
+ <div class="filters" id="dfilters"></div>
+ <p class="muted" id="count" aria-live="polite"></p>
+ <div id="results"></div>
+</div></section>
+
+<section id="learn"></section>
+<section id="about"></section>
+</main>
+<footer><div class="wrap">
+ <div class="brandf"><span class="chip"><img src="%LOGO%" alt="" width="251" height="440"></span><b>GMOnitor</b></div>
+ <p>An academic prototype, not an official government service. Records last checked <span id="vd"></span>.</p>
+ <nav aria-label="Footer"><a href="#about">Method and sources</a><a href="#learn">Educational Resources</a></nav>
+</div></footer>
+<dialog id="dlg"><button type="button" class="x" aria-label="Close">×</button><div id="dlgbody"></div></dialog>
+<script>/*JS*/</script>
+</body></html>

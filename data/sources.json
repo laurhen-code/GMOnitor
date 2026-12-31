@@ -1,0 +1,137 @@
+{
+ "bpi_ffp": [
+  "Bureau of Plant Industry: approved direct-use events (JDC 2016)",
+  "https://biotech.buplant.da.gov.ph/jdc16use.html",
+  "Government"
+ ],
+ "bpi_prop": [
+  "Bureau of Plant Industry: commercial propagation applications (JDC 2016)",
+  "https://biotech.buplant.da.gov.ph/2016propagation.html",
+  "Government"
+ ],
+ "ncbp": [
+  "NCBP: 2021 GM applications (JDC 2021)",
+  "https://ncbp.dost.gov.ph/policies/circulars/2021-gm-applications/",
+  "Government"
+ ],
+ "bpi_adopt": [
+  "BPI: GM crop adoption, August 2021 to February 2022",
+  "https://biotech.buplant.da.gov.ph/pdf/Adoptionfiles/GM-ADOPTION-DATA-August-2021-February-2022v2page1.pdf",
+  "Government"
+ ],
+ "fas24": [
+  "USDA FAS: Philippines Agricultural Biotechnology Annual (RP2024-0039)",
+  "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Agricultural+Biotechnology+Annual_Manila_Philippines_RP2024-0039.pdf",
+  "Government (foreign)"
+ ],
+ "philrice_faq": [
+  "DA-PhilRice: Malusog Rice FAQs (Feb 2025)",
+  "https://www.philrice.gov.ph/wp-content/uploads/2025/06/Malusog-Rice-FAQs-Feb-2025.pdf",
+  "Government"
+ ],
+ "philrice_rd": [
+  "DA-PhilRice: 2023 R&D Highlights, Malusog Rice",
+  "https://www.philrice.gov.ph/wp-content/uploads/2025/07/2023-RandD-Highlights-Program_Malusog-Rice.pdf",
+  "Government"
+ ],
+ "philrice_harvest": [
+  "DA-PhilRice: new high-yield record for Malusog Rice (2023)",
+  "https://www.philrice.gov.ph/?p=22082",
+  "Government"
+ ],
+ "philrice_cat": [
+  "DA-PhilRice: Malusog Rice in Catanduanes",
+  "https://www.philrice.gov.ph/?p=21288",
+  "Government"
+ ],
+ "philfida_batac": [
+  "DA-PhilFIDA: first Bt cotton harvest, Batac (May 2024)",
+  "https://philfida.da.gov.ph/2024/05/13/celebrating-success-the-1st-bt-cotton-harvest-launched/",
+  "Government"
+ ],
+ "philfida_mallig": [
+  "DA-PhilFIDA: ceremonial planting of Bt cotton, Mallig (Jan 2024)",
+  "https://philfida.da.gov.ph/index.php/news-articles/268-ceremonial-planting-of-bt-cottonseeds-in-mallig-isabela",
+  "Government"
+ ],
+ "philstar03": [
+  "Philstar: first Bt corn harvest (June 2003)",
+  "https://philstar.com/business/agriculture/2003/06/01/208382/it146s-bt-corn-harvest-time",
+  "News"
+ ],
+ "philstar01": [
+  "Philstar: Greenpeace-commissioned product tests (March 2001)",
+  "https://philstar.com/nation/2001/03/16/104719/strict-labeling-system-gmo-foods-urged",
+  "News"
+ ],
+ "nestle01": [
+  "Philstar: DA on labeling; Nestle Philippines statement (March 2001)",
+  "https://www.philstar.com/nation/2001/03/17/104727/da-push-truthful-labeling-gmo-foods",
+  "News"
+ ],
+ "justfood01": [
+  "just-food: Greenpeace baby food and cereal tests (2001)",
+  "https://www.just-food.com/?p=34393",
+  "News reporting an advocacy group"
+ ],
+ "novartis": [
+  "Business & Human Rights Centre: Novartis confirms GM soy",
+  "https://www.business-humanrights.org/en/novartis-finds-gmo-soy-in-philippines-baby-food",
+  "NGO archive"
+ ],
+ "bulatlat": [
+  "Bulatlat: GE-contaminated rice still on shelves (c. 2007)",
+  "https://www.bulatlat.com/?p=11948",
+  "News"
+ ],
+ "ca24": [
+  "Court of Appeals decision, CA-G.R. SP No. 00038 (April 2024)",
+  "https://www.keine-gentechnik.de/fileadmin/news_links/1715343897-urteil-philippinen-ca-g-r-sp-no-00038.pdf",
+  "Court (hosted copy)"
+ ],
+ "inq_ca": [
+  "Inquirer: CA limits ruling to Golden Rice and Bt eggplant (Aug 2024)",
+  "https://newsinfo.inquirer.net/1976893/ca-only-bt-eggplant-golden-rice-covered-by-ruling-banning-gmos",
+  "News"
+ ],
+ "bm26": [
+  "BusinessMirror: Supreme Court ruling still awaited (Jan 2026)",
+  "https://businessmirror.com.ph/2026/01/04/agri-biotech-advocates-listen-to-the-farmers/",
+  "News"
+ ],
+ "nas": [
+  "US National Academies: Genetically Engineered Crops (2016)",
+  "https://www.ncbi.nlm.nih.gov/books/NBK424529/",
+  "Scientific consensus report"
+ ],
+ "nas_news": [
+  "National Academies news release (May 2016)",
+  "https://www.nationalacademies.org/news/2016/05/genetically-engineered-crops-experiences-and-prospects-new-report",
+  "Scientific body"
+ ],
+ "afidchao": [
+  "Afidchao et al. (2014): farm-level economics of GM corn, Isabela",
+  "https://agris.fao.org/search/en/records/65de1d9a0f3e94b9e5caaf02",
+  "Peer-reviewed study"
+ ],
+ "mongabay": [
+  "Mongabay: T'boli farmers' soil erosion study, Lake Sebu",
+  "https://news.mongabay.com/2026/11/philippine-corn-farmers-investigate-links-between-chemical-farming-and-soil-erosion/",
+  "News on citizen-led study"
+ ],
+ "ibon": [
+  "UCA News: IBON/MASIPAG survey of Bt corn farmers (2012)",
+  "https://www.ucanews.com/amp/study-reveals-drawbacks-of-gm-corn/58889",
+  "News on advocacy survey"
+ ],
+ "geo": [
+  "Boundaries: faeldon/philippines-json-maps, from NAMRIA and PSA via OCHA (CC BY-IGO)",
+  "https://github.com/faeldon/philippines-json-maps",
+  "Open data"
+ ],
+ "pmc_hist": [
+  "Table of Bt maize events approved for cultivation, with first approval years (PMC9729323)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9729323/table/Tab3",
+  "Peer-reviewed article"
+ ]
+}
